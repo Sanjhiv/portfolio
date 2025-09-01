@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sanjhiv</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Sanjhiv</h1>
+      <ul>
+        <li><a href="#projects">Work</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#awards">Awards</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero">
+      <div class="intro">
+        <h2>Hello, I’m <span class="highlight">Sanjhiv A</span></h2>
+        <p>Designer • Visual Storyteller • Front-End Developer</p>
+        <p>I specialize in crafting engaging and intuitive digital experiences that blend creativity with technical precision.</p>
+        <a href="Resume43.pdf" class="btn">Download Resume</a>
+      </div>
+      <div class="photo">
+        <img src="img.jpg" alt="Profile Photo" />
+      </div>
+    </div>
+  </header>
+
+  <!-- Portfolio Section -->
+  <section id="projects">
+    <h2>Selected Work</h2>
+    <div class="grid">
+      <div class="card" onclick="openModal('poster')">
+        <img src="im1.png" alt="Web Page Design" />
+        <h3>Web Page Design</h3>
+        <p>Innovative and user-centric design for a food delivery app (Zomato).</p>
+      </div>
+      <div class="card" onclick="openModal('photo-editing')">
+        <img src="im2.png" alt="Photo Editing" />
+        <h3>Photo Editing</h3>
+        <p>Expert retouching demonstrating strong aesthetic and color grading skills.</p>
+      </div>
+      <div class="card" onclick="openModal('ui-ux')">
+        <img src="im3.png" alt="UI/UX Design" />
+        <h3>UI/UX Design</h3>
+        <p>Clean, user-friendly interface prototypes focused on seamless user experience.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>Core Competencies</h2>
+    <div class="skill-bar">
+      <p>Graphic Design</p>
+      <div class="bar"><span style="width: 95%"></span></div>
+    </div>
+    <div class="skill-bar">
+      <p>Photo Editing</p>
+      <div class="bar"><span style="width: 90%"></span></div>
+    </div>
+    <div class="skill-bar">
+      <p>UI/UX Design</p>
+      <div class="bar"><span style="width: 85%"></span></div>
+    </div>
+    <div class="skill-bar">
+      <p>Front-End Development (HTML/CSS/JS)</p>
+      <div class="bar"><span style="width: 75%"></span></div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education">
+    <h2>Education</h2>
+    <ul>
+      <li><b>Saranathan College of Engineering</b> — B.Tech in Information Technology (2022–Present)</li>
+      <li><b>Sowdaambikaa Higher Secondary School</b> — HSC (83.5%)</li>
+      <li><b>Sri Kalaimagal Higher Secondary School</b> — SSLC (88%)</li>
+    </ul>
+  </section>
+
+  <!-- Awards Section -->
+  <section id="awards">
+    <h2>Awards & Recognition</h2>
+    <ul>
+      <li>🏆 First Prize — Web & Poster Design Competition</li>
+      <li>🏅 Winner — Project Expo</li>
+      <li>⭐ Best Performer — Smart Innovators Hackathon</li>
+    </ul>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Sanjhiv A. Crafted with ❤️ to inspire design excellence.</p>
+  </footer>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+</body>
+</html>
